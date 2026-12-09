@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "nano-banana-3-skill",
+  "description": "The Beatra Nano Banana 3 Image Studio skill as a Claude Code plugin.",
+  "owner": {
+    "name": "Beatra AI",
+    "url": "https://github.com/beatra-ai"
+  },
+  "plugins": [
+    {
+      "name": "nano-banana-3-studio",
+      "source": "./",
+      "description": "Make Nano Banana 3 images from a text prompt, or edit and combine up to four of your photos, with transparent PNGs and sizes from 1K to 8K."
+    }
+  ]
+}
