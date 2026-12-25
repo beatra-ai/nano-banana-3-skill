@@ -23,7 +23,7 @@ Make images with Nano Banana 3, Google's Gemini image model: start from a text p
 
 | Skill | Entry point | Version |
 | --- | --- | --- |
-| [`nano-banana-3-studio`](skills/nano-banana-3-studio) | [SKILL.md](skills/nano-banana-3-studio/SKILL.md) | 0.1.3 |
+| [`nano-banana-3-studio`](skills/nano-banana-3-studio) | [SKILL.md](skills/nano-banana-3-studio/SKILL.md) | 0.1.4 |
 
 This repository is published automatically from [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/nano-banana-3-studio). Report issues there.
 

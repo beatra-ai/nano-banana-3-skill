@@ -23,7 +23,7 @@
 
 | Skill | Entry point | Version |
 | --- | --- | --- |
-| [`nano-banana-3-studio`](skills/nano-banana-3-studio) | [SKILL.md](skills/nano-banana-3-studio/SKILL.md) | 0.1.3 |
+| [`nano-banana-3-studio`](skills/nano-banana-3-studio) | [SKILL.md](skills/nano-banana-3-studio/SKILL.md) | 0.1.4 |
 
 本仓库由 [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/nano-banana-3-studio) 自动发布，问题请到那里反馈。
 

@@ -23,7 +23,7 @@ Google の Gemini 画像モデル Nano Banana 3 で、テキストから画像�
 
 | Skill | Entry point | Version |
 | --- | --- | --- |
-| [`nano-banana-3-studio`](skills/nano-banana-3-studio) | [SKILL.md](skills/nano-banana-3-studio/SKILL.md) | 0.1.3 |
+| [`nano-banana-3-studio`](skills/nano-banana-3-studio) | [SKILL.md](skills/nano-banana-3-studio/SKILL.md) | 0.1.4 |
 
 このリポジトリは [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/nano-banana-3-studio) から自動的に公開されています。問題の報告はそちらへお願いします。
 
